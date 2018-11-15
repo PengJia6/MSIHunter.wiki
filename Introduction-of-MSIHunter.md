@@ -1,1 +1,0 @@
-MSIhunter is a ultra fast tools for Microsatellite Instability (MSI) evaluation 
