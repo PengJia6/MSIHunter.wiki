@@ -12,7 +12,9 @@ If you want to use MSIhunter, you need python3 with numpy, pandas and scipy.
 git clone https://github.com/TheJacksonLaboratory/Picky.git
 
 python path/to/MSIHunter/src/MSIHunter.py -m path/to/MSIHunter/data/XXX.csv \\
+
 -i sample.bam \\
+
 -o prefix
 
 
