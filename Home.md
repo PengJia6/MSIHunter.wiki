@@ -8,10 +8,9 @@ If you want to know more detail about MSIHunter,please visit the page [Introduct
 # Requirement
 If you want to use MSIhunter, you need python3 with numpy, pandas and scipy.
 # Quick start
-cd workspace 
 
 git clone https://github.com/TheJacksonLaboratory/Picky.git
 
-python workspace/MSIHunter/src/MSIHunter -m workspace/MSIHunter/data/XXX.csv -i sample.bam -o prefix
+python path/to/MSIHunter/src/MSIHunter.py -m path/to/MSIHunter/data/XXX.csv -i sample.bam -o prefix
 
 
