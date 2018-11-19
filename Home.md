@@ -5,8 +5,6 @@ Welcome to the MSIHunter wiki!
 If you want to know more detail about MSIHunter,please visit the page [Introduction of MSIHunter](https://github.com/PengJia6/MSIHunter/wiki/Introduction-of-MSIHunter)
 
 
-# Download
-
 # Installation
 
 # Quick start
