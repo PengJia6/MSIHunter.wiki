@@ -14,10 +14,6 @@ steq 1: download the python script from the github
 
 step 2: MSI detection 
 
-        python path/to/MSIHunter/src/MSIHunter.py -m path/to/MSIHunter/data/XXX.csv \\
-
-                      -i sample.bam \\
-
--                     -o prefix
+        python path/to/MSIHunter/src/MSIHunter.py -m path/to/MSIHunter/data/XXX.csv -i sample.bam -o prefix
 
 
