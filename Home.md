@@ -6,13 +6,15 @@ If you want to know more detail about MSIHunter,please visit the page [Introduct
 
 
 # Requirement
-If you want to use MSIhunter, you need python3 with numpy, pandas and scipy.
+If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scipy.
 # Quick start
 step 1: download the python script from the github 
 
         git clone https://github.com/TheJacksonLaboratory/Picky.git
 
-step 2: MSI detection 
+step 2: Select the 
+
+step 3: MSI detection 
 
         python path/to/MSIHunter/src/MSIHunter.py -m path/to/MSIHunter/data/XXX.csv -i sample.bam -o prefix
 
