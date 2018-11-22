@@ -12,7 +12,9 @@ step 1: download the python script from the github
 
         git clone https://github.com/TheJacksonLaboratory/Picky.git
 
-step 2: Select the 
+step 2: Select the discriminative Microsatellites for each cancer type.
+        
+        pyhton path/to/MSIHunter/src/SelectDiscriminativeMS.py -train trainInfo.csv -m microsatellites_GRch38.csv -w MSIHunterTrain -t 3  2> output.e 1>output.o
 
 step 3: MSI detection 
 
