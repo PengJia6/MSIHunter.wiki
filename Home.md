@@ -10,7 +10,7 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scip
 # Quick start
 Step 1: download the python script from the github 
 
-        git clone https://github.com/TheJacksonLaboratory/Picky.git
+        git clone [https://github.com/PengJia6/MSIHunter.git](https://github.com/PengJia6/MSIHunter.git)
 
 Step 2: Select the discriminative Microsatellites for each cancer type.For same cancer,same sequencing region, this step only need to be done once. 
         
