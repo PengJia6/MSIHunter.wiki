@@ -16,7 +16,7 @@ Step 2: Select the discriminative Microsatellites for each cancer type.For same 
         
         pyhton path/to/MSIHunter/src/SelectDiscriminativeMS.py -train trainInfo.csv -m microsatellites_GRch38.csv -w MSIHunterTrain -t 3  2> output.e 1>output.o
 
-step 3: MSI detection 
+Step 3: MSI detection 
 
         python path/to/MSIHunter/src/MSIHunter.py -m path/to/MSIHunter/data/XXX.csv -i sample.bam -o prefix
 
