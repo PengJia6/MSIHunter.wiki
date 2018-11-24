@@ -1,5 +1,5 @@
 
-Welcome to the MSIHunter wiki!
+Welcome to the MSIhunter wiki!
 
 # What is MSIhunter?
 MSIhunter is a Python program for Microsatellites Instability (MSI) detection using only tumor next generation sequencing data and accepts the whole genome sequencing, who exome sequencing and target region sequencing data to do MSI test. First of all, MSIhunter need some cancer samples with MSI status and sequencing data to train the program, then MSIhunter give a set of discriminative microsatellite regions and corresponding instable threshold from this kind of cancer and sequencing strategy.
