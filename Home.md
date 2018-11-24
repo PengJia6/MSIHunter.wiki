@@ -13,11 +13,11 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scip
 # Quick start
 Step 1: download the python script from the github 
 
-`git clone https://github.com/PengJia6/MSIHunter.git`
+        git clone https://github.com/PengJia6/MSIHunter.git
 
 Step 2: Select the discriminative Microsatellites for each cancer type.For same cancer,same sequencing region, this step only need to be done once. 
 
-`pyhton path/to/MSIHunter/src/SelectDiscriminativeMS.py -train trainInfo.csv -m microsatellites_GRch38.csv -w MSIHunterTrain -t 3  2> output.e 1>output.o`
+        pyhton path/to/MSIHunter/src/SelectDiscriminativeMS.py -train trainInfo.csv -m microsatellites_GRch38.csv -w MSIHunterTrain -t 3  2> output.e 1>output.o
 
 Step 3: MSI detection 
 
