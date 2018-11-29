@@ -6,12 +6,11 @@ Fisrt, MSIhunter need to scan the whole genome or the genome region you are inte
 
 # Feature of MSIhunter
 
-* MSIhunter uses only tumor sequencing data to evaluate this MSI without a normal control.* 
+* MSIhunter uses only tumor sequencing data to evaluate this MSI without a normal control.
 
-* MSIhunter selectes a set of discriminative microsatellites instead of all micosatellites sequencing coverage microsatellites to evaluate MSI of cancer sample.* 
+* MSIhunter selectes a set of discriminative microsatellites instead of all micosatellites sequencing coverage microsatellites to evaluate MSI of cancer sample.
 
-* For each microsatellite, MSI evaluate its stability using the probability model of multinomial distribution.*
-*  
+* For each microsatellite, MSI evaluate its stability using the probability model of multinomial distribution.
 * The sensitivity and specificity of MSIhunter to evaluate is very high, and time and computing resources cost are very low.    
   
 
