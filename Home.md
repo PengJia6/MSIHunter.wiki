@@ -10,6 +10,10 @@ If you want to know more detail about MSIHunter,please visit the page [Introduct
 
 # Requirement
 If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scipy.
+# Usage
+  Version 0.1
+  script.py [options]
+  ## 
 # Quick start
 Step 1: download the python script from the github 
 
