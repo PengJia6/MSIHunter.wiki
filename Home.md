@@ -11,28 +11,47 @@ If you want to know more detail about MSIHunter,please visit the page [Introduct
 # Requirement
 If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scipy.
 # Usage
-  Version 0.1
 
-  script.py [options]
-  ## SelectDiscriminativeMS.py [options]
+     Version 0.1
+     python script.py [options]
+
+  ### SelectDiscriminativeMS.py [options]
 
      Select discriminative microsatellites for each type of tumor.
 
      optional arguments:
-       -h  --help            show this help message and exit
+       -h,  --help            
+               show this help message and exit
        -train  --train_set_for_sites_selection  <string>
-                        train set information [required]
-       -w   --workspace  <string>
-                        prefix of the output [required]
-       -m   --Microsatellite <string>
-                        path of the Microsatellite [required]
-       -t   --threads <int>
-                        Number of additional threads to use [default:4]
-       -q   --minimum_mapping_quality <int>
-                        minimum mapping quality of read [default:20]
-       -s   --minimum_support_reads <int>
-                        minimum support reads of an available microsatellite [default:20]
+               train set information [required]
+       -w,  --workspace  <string>
+               prefix of the output [required]
+       -m,  --Microsatellite <string>
+               path of the Microsatellite [required]
+       -t,  --threads <int>
+               Number of additional threads to use [default:4]
+       -q,  --minimum_mapping_quality <int>
+               minimum mapping quality of read [default:20]
+       -s,  --minimum_support_reads <int>
+               minimum support reads of an available microsatellite [default:20]
 
+  ### MSIhunter.py [options]
+     Evaluate MSI using only tumor sequencing data
+     optional arguments:
+       -h,  --help            
+               show this help message and exit
+       -i,  --input_configure_file <string>
+               The path of input configure files [required]
+       -w,  --workspace <string>
+               prefix of the output [required]
+       -m,  --Microsatellite_configure <string>
+               path of the Microsatellite configure files [required]
+       -t,  --threads <int>
+               Number of additional threads to use [default:4]
+       -q,  --minimum_mapping_quality <int>
+               minimum mapping quality of read [default:20]
+       -s,  --minimum_support_reads <int>
+               minimum support reads of an available microsatellite [default:20]
 
 
 
