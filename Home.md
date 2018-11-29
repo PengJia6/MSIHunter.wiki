@@ -59,26 +59,25 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scip
 
 **Step 1: Prepare the envirinment**
       
-Make sure you have python3 with pysam,numpy, pandas and scipy on your environment,if not, you will need to install it using pip3 or conda:
+Make sure you have python3 with pysam,numpy, pandas and scipy on your environment,if not, you will need to install these packages using pip or conda:
 
-        Using pip3: pip3 install pysam numpy scipy pandas
+        Using pip: pip install pysam numpy scipy pandas
         Using conda: conda install pysam numpy scipy pandas 
-
-**Step 2: Download the python script and data from the github **
+**Step 2: Download the python script and data from the github**
 
         git clone https://github.com/PengJia6/MSIHunter.git
 
-******Step 3: Scan the microsatellites from reference genome ******
+**Step 3: Scan the microsatellites from reference genome**
 
-Step 4: Select the discriminative Microsatellites for each cancer type.
-        For same cancer, this step only need to be done once. This step need some cases that you know the MSI status, and we recommend that both MSI positive (MSI-H) and MSI (MSI-L/MSS) negative you use in this step should more than 20, under this circumstances, you will get more reliable results.
+**Step 4: Select the discriminative Microsatellites for each cancer type.**
+
+For same cancer, this step only need to be done once. This step need some cases that you know the MSI status, and we recommend that both MSI positive (MSI-H) and MSI (MSI-L/MSS) negative you use in this step should more than 20, under this circumstances, you will get more reliable results.
 
         pyhton path/to/MSIHunter/src/SelectDiscriminativeMS.py -train trainInfo.csv -m microsatellites_GRch38.csv -w MSIHunterTrain
 
-      If you don't have enough data to do this step you can use the discriminative Microsatellites selected by us. We provided the result of colorectal, gastric and endometrial cancer, and the training data is from TCGA.
+If you don't have enough data to do this step you can use the discriminative Microsatellites selected by us. We provided the result of colorectal, gastric and endometrial cancer, and the training data is from TCGA.
 
-
-Step 5: MSI Evaluation
+**Step 5: MSI Evaluation**
 
         python path/to/MSIhunter/src/MSIhunter.py -m path/to/MSIHunter/data/XXX.csv -i input.csv -o prefix 2>output.e 1>output.o
 
