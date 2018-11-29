@@ -80,4 +80,5 @@ If you don't have enough data to do this step you can use the discriminative Mic
 
         python path/to/MSIhunter/src/MSIhunter.py -m mirosatellitesConfig.csv -i inputConfig.csv -o prefix
 
+# Input and output
 
