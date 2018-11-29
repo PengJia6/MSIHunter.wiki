@@ -15,23 +15,25 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scip
 
   script.py [options]
   ## SelectDiscriminativeMS.py [options]
-``Select discriminative microsatellites for each type of tumor!
 
-optional arguments:
-  -h, --help            show this help message and exit
-  -train TRAIN_SET_FOR_SITES_SELECTION, --train_set_for_sites_selection TRAIN_SET_FOR_SITES_SELECTION
+     Select discriminative microsatellites for each type of tumor.
+
+     optional arguments:
+       -h  --help            show this help message and exit
+       -train  --train_set_for_sites_selection  <string>
                         train set information [required]
-  -w WORKSPACE, --workspace WORKSPACE
+       -w   --workspace  <string>
                         prefix of the output [required]
-  -m MICROSATELLITE, --Microsatellite MICROSATELLITE
+       -m   --Microsatellite <string>
                         path of the Microsatellite [required]
-  -t THREADS, --threads THREADS
+       -t   --threads <int>
                         Number of additional threads to use [default:4]
-  -q MINIMUM_MAPPING_QUALITY, --minimum_mapping_quality MINIMUM_MAPPING_QUALITY
+       -q   --minimum_mapping_quality <int>
                         minimum mapping quality of read [default:20]
-  -s MINIMUM_SUPPORT_READS, --minimum_support_reads MINIMUM_SUPPORT_READS
-                        minimum support reads of an available microsatellite
-                        [default:20]
+       -s   --minimum_support_reads <int>
+                        minimum support reads of an available microsatellite [default:20]
+
+
 
 
 # Quick start
