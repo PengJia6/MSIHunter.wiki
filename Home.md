@@ -56,7 +56,7 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scip
 
 # Quick start
 
-**Step 1: Prepare the envirinment**
+**Step 1: Prepare the environment**
       
 Make sure you have python3 with pysam,numpy, pandas and scipy in your environment,if not, you will need to install these packages using pip or conda:
 
