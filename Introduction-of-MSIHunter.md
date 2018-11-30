@@ -15,7 +15,7 @@ Fisrt, MSIhunter need to scan the whole genome or the genome region you are inte
 
 ## Evaluate of the stability of a microsatellite.
 ## Selecte the discriminative microsatellites
-## Evaluation the 
+## Evaluate the MSI
 
 
 
