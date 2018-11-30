@@ -2,9 +2,9 @@
 Welcome to the MSIhunter wiki!
 
 # What is MSIhunter?
-MSIhunter is a Python program for Microsatellites Instability (MSI) detection using only tumor next generation sequencing data and accepts the whole genome sequencing, whole exome sequencing and target region sequencing data to do MSI evaluation. 
+MSIhunter is a Python program for Microsatellites Instability (MSI) detection using only tumor next generation sequencing data and accepting the whole genome sequencing, whole exome sequencing and target region sequencing data to do MSI evaluation. 
 
-If you want to know more detail about MSIHunter,please visit the page [Introduction of MSIHunter](https://github.com/PengJia6/MSIHunter/wiki/Introduction-of-MSIHunter)
+If you want to know more details about MSIHunter,please visit the page [Introduction of MSIHunter](https://github.com/PengJia6/MSIHunter/wiki/Introduction-of-MSIHunter)
 
 
 # Requirement
@@ -58,7 +58,7 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scip
 
 **Step 1: Prepare the envirinment**
       
-Make sure you have python3 with pysam,numpy, pandas and scipy on your environment,if not, you will need to install these packages using pip or conda:
+Make sure you have python3 with pysam,numpy, pandas and scipy in your environment,if not, you will need to install these packages using pip or conda:
 
         Using pip: pip install pysam numpy scipy pandas
         Using conda: conda install pysam numpy scipy pandas 
@@ -70,11 +70,11 @@ Make sure you have python3 with pysam,numpy, pandas and scipy on your environmen
 
 **Step 4: Select the discriminative Microsatellites for each cancer type.**
 
-For same cancer, this step only need to be done once. This step need some cases that you know the MSI status, and we recommend that both MSI positive (MSI-H) and MSI (MSI-L/MSS) negative you use in this step should more than 20, under this circumstances, you will get more reliable results.
+For the same cancer, this step only need to be done once. This step needs some cases that you know the MSI status, and we recommend that both MSI positive (MSI-H) and MSI (MSI-L/MSS) negative you use in this step should be more than 20, under this circumstance, you will get more reliable results.
 
         pyhton path/to/MSIHunter/src/SelectDiscriminativeMS.py -train trainInfo.csv -m microsatellites_GRch38.csv -w MSIHunterTrain
 
-If you don't have enough data to do this step you can use the discriminative Microsatellites selected by us. We provided the result of colorectal, gastric and endometrial cancer, and the training data is from TCGA.
+If you don't have enough data to do this step you can use the discriminative Microsatellites selected by us. We provide the results of colorectal, gastric and endometrial cancer, and the training data is from TCGA.
 
 **Step 5: MSI Evaluation**
 
