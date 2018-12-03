@@ -15,6 +15,28 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scip
      python script.py [options]
 
   ### python SelectDiscriminativeMS.py [options]
+     
+     Scan the reference genome to get microsatellites
+
+     optional arguments:
+
+       -h,  --help            
+               show this help message and exit
+       -r,  --reference REFERENCE <string>
+               path of reference file [required]
+       -m,  --microsatellites <string>
+               path of output microsatellites [required]
+       --maximal_repeat_unit_size <int>
+               maximal repeat unit size [default: 5]
+       --context_length <int>
+               size of prefix and suffix in output [default: 5]
+       --ranges_of_repeat_times <string>
+               ranges_of_repeat_times [default: 1-1:10;2-5:5]
+       -t,  --threads <int>
+               umber of additional threads to use [default: 1]
+
+
+  ### python SelectDiscriminativeMS.py [options]
 
      Select discriminative microsatellites for each type of tumor.
 
