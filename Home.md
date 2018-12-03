@@ -30,8 +30,8 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scip
                maximal repeat unit size [default: 5]
        --context_length <int>
                size of prefix and suffix in output [default: 5]
-       --ranges_of_repeat_times <string>
-               ranges_of_repeat_times [default: 1-1:10;2-5:5]
+       --minimum_repeat_times <string>
+               minimum repeat times of microsatellites [default: 1-1:10;2-5:5]
        -t,  --threads <int>
                umber of additional threads to use [default: 1]
 
