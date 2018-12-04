@@ -73,7 +73,7 @@ This step you need to provide the input configure file and the micosatellites co
             │   │   ├── TCGA-00-0011
             │   │   ├── TCGA-00-0011.dis
             │   │   └── TCGA-00-0011.pro
-            │   └── TCGA-00-0011
+            │   └── TCGA-00-0012
             │       ├── TCGA-00-0012
             │       ├── TCGA-00-0012.dis
             │       └── TCGA-00-0012.pro
