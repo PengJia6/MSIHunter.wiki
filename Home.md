@@ -100,7 +100,7 @@ First, you need to scan the reference genome to get all microsatellites of the w
 
 For the same cancer, this step only need to be done once. This step needs some cases that you know the MSI status, and we recommend that both MSI positive (MSI-H) and MSI (MSI-L/MSS) negative you use in this step should be more than 20, under this circumstance, you will get more reliable results.
 
-        pyhton path/to/MSIHunter/src/SelectDiscriminativeMS.py -i trainInfo.csv -m microsatellites_GRch38.csv -o MSIHunterTrain
+        pyhton path/to/MSIHunter/src/SelectDiscriminativeMS.py -i trainConfigure.csv -m microsatellites_GRch38.csv -o MSIHunterTrain
 
 If you don't have enough data to do this step you can use the discriminative Microsatellites selected by us. We provide the results of colorectal, gastric and endometrial cancer, and the training data is from TCGA.
 
