@@ -4,7 +4,7 @@ Welcome to the MSIhunter wiki!
 # What is MSIhunter?
 MSIhunter is a Python program for Microsatellites Instability (MSI) detection using only tumor next generation sequencing data and accepting the whole genome sequencing, whole exome sequencing and target region sequencing data. 
 
-For more details about MSIHunter,please visit the page [Introduction of MSIHunter](https://github.com/PengJia6/MSIHunter/wiki/Introduction-of-MSIHunter)
+For more details about MSIHunter, please visit the page [Introduction of MSIHunter](https://github.com/PengJia6/MSIHunter/wiki/Introduction-of-MSIHunter)
 
 
 # Requirement
@@ -96,7 +96,7 @@ First, you need to scan the reference genome to get all microsatellites of the w
 
         python ScanMicosatellites.py -r GRCh38.d1.vd1.fa -m GRCh38.d1.vd1.fa.microsatellites
 
-**Step 4: Select the discriminative Microsatellites for each cancer type.**
+**Step 4: Select the discriminative microsatellites for each cancer type.**
 
 For the same cancer, this step only need to be done once. This step needs some cases that you know the MSI status, and we recommend that both MSI positive (MSI-H) and MSI (MSI-L/MSS) negative you use in this step should be more than 20, under this circumstance, you will get more reliable results.
 
@@ -108,4 +108,4 @@ If you don't have enough data to do this step you can use the discriminative Mic
 
         python MSIhunter.py -mc mirosatellitesConfig.csv -i inputConfig.csv -o MSIHunterResult
 
-For more details about MSIHunter input and output format,please visit the page [Input and output](https://github.com/PengJia6/MSIHunter/wiki/Input-and-Output)
+For more details about MSIHunter input and output format, please visit the page [Input and output](https://github.com/PengJia6/MSIHunter/wiki/Input-and-Output)
