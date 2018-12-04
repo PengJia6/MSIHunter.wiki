@@ -1,4 +1,4 @@
-# Input and output
+
 ### Scan the microsatellites from reference genome (ScanMicosatellites.py)
 The input of ScanMicosatellites.py is reference genome file, and the output is the information of the microsatellites in the genome.
 
@@ -107,6 +107,7 @@ This step you need to provide the input configure file and the micosatellites co
            8:1 9:5 10:45 11:1
 
 * Format of the profile file (TCGA-00-0012.pro)
+
            id,chr,pos,motif,motifLen,repeatTimes,prefix,suffix,threshold,p
            chr1_26453,chr1,26453,GT,2,6,TGTTA,TTGCT,0.0105,0.2000
            chr1_28588,chr1,28588,T,1,15,GGTGG,GCATC,0.0325,0.3000
