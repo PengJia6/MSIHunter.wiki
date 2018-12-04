@@ -21,10 +21,11 @@ The input of ScanMicosatellites.py is reference genome file, and the output is t
             repeatTimes: repeat times 
             prefix: the prefix sequence of the microsatellite 
             suffix: the suffix sequence of the microsatellite 
-###  Select the discriminative Microsatellites (SelectDiscriminativeMS.py)
+###  Select the discriminative microsatellites (SelectDiscriminativeMS.py)
 This step needs to be done according to the train cases, you need to provide the configure file of your train set information and the microsatellites you obtain from the previous step or the microsatellites on our github. 
 
         pyhton SelectDiscriminativeMS.py -i trainConfigure.csv -m GRCh38.d1.vd1.fa.microsatellites -o MSIHunterTrain
+
         Input: 
             ├── trainConfigure.csv  
             └── GRCh38.d1.vd1.fa.microsatellites
@@ -50,6 +51,7 @@ This step needs to be done according to the train cases, you need to provide the
            TCGA-00-0002,path/TCGA-00-0002.bam,TCGA-CRC,MSI-H
            TCGA-00-0003,path/TCGA-00-0003.bam,TCGA-STAD,MSS
            TCGA-00-0004,path/TCGA-00-0004.bam,TCGA-STAD,MSI-H
+
 * Format of the DiscriminativeLocis file (DiscriminativeLocis_TCGA-STAD.csv)
 
            ID,chr,pos,motif,motifLen,repeatTimes,prefix,suffix,threshold
