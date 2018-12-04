@@ -125,6 +125,19 @@ The input of ScanMicosatellites.py is reference genome file, and the output is t
         chr1_33530,chr1,33530,T,1,11,TTTTC,ATATA
 
 
+        Notes:
+            ID: the identification of the microsatellite
+            chr: contig name of the microsatellite
+            pos: position of the microsatellite
+            motif: repeat unit 
+            motifLen: repeat unit length
+            repeatTimes:repeat unit times 
+            prefix:
+            suffix
+
+
+ 
+
 
 
 
