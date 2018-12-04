@@ -8,13 +8,13 @@ For more details about MSIHunter,please visit the page [Introduction of MSIHunte
 
 
 # Requirement
-If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scipy.
+If you want to use MSIhunter, you need python3 with pysam,numpy, pandas,numba and scipy.
 # Usage
 
      Version 0.1
      python script.py [options]
 
-  ### python SelectDiscriminativeMS.py [options]
+  ### python ScanMicosatellites.py [options]
      
      Scan the reference genome to get microsatellites
 
@@ -84,13 +84,17 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scip
       
 Make sure you have python3 with pysam,numpy, pandas and scipy in your environment,if not, you will need to install these packages using pip or conda:
 
-        Using pip: pip install pysam numpy scipy pandas
-        Using conda: conda install pysam numpy scipy pandas 
+        Using pip: pip install pysam numpy scipy numba pandas
+        Using conda: conda install pysam numpy scipy numba pandas 
 **Step 2: Download the python script and data from the github**
 
         git clone https://github.com/PengJia6/MSIHunter.git
 
 **Step 3: Scan the microsatellites from reference genome**
+
+First, you need to scan the reference genome to get all microsatellites of the whole genome or you sequencing regions, after this you will get the infomation of each microsatellites. You can download the microsatellites infomation of GRCh38.d1.vd1 on our github directly if you use this reference genome version.
+
+        python ScanMicosatellites.py -r GRCh38.d1.vd1.fa -m GRCh38.d1.vd1.fa.microsatellites
 
 **Step 4: Select the discriminative Microsatellites for each cancer type.**
 
