@@ -8,7 +8,7 @@ For more details about MSIHunter,please visit the page [Introduction of MSIHunte
 
 
 # Requirement
-If you want to use MSIhunter, you need python3 with pysam,numpy, pandas,numba and scipy.
+If you want to use MSIhunter, you need python3 with pysam, numpy, pandas, numba and scipy.
 # Usage
 
      Version 0.1
@@ -22,18 +22,18 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas,numba an
 
        -h,  --help            
                show this help message and exit
-       -r,  --reference REFERENCE <string>
+       -r,  --reference <string>
                path of reference file [required]
        -m,  --microsatellites <string>
                path of output microsatellites [required]
        --maximal_repeat_unit_size <int>
                maximal repeat unit size [default: 5]
        --context_length <int>
-               size of prefix and suffix in output [default: 5]
+               size of prefix and suffix output [default: 5]
        --minimum_repeat_times <string>
                minimum repeat times of microsatellites [default: 1-1:10;2-5:5]
        -t,  --threads <int>
-               umber of additional threads to use [default: 1]
+               n1  umber of additional threads to use [default: 1]
 
 
   ### python SelectDiscriminativeMS.py [options]
@@ -50,7 +50,7 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas,numba an
        -m,  --microsatellite <string>
                path of the Microsatellite [required]
        -t,  --threads <int>
-               Number of additional threads to use [default:4]
+               number of additional threads to use [default:4]
        -q,  --minimum_mapping_quality <int>
                minimum mapping quality of read [default:20]
        -s,  --minimum_support_reads <int>
@@ -82,7 +82,7 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas,numba an
 
 **Step 1: Prepare the environment**
       
-Make sure you have python3 with pysam,numpy, pandas and scipy in your environment,if not, you will need to install these packages using pip or conda:
+Make sure you have python3 with pysam, numpy, pandas,numba and scipy in your environment,if not, you will need to install these packages using pip or conda:
 
         Using pip: pip install pysam numpy scipy numba pandas
         Using conda: conda install pysam numpy scipy numba pandas 
