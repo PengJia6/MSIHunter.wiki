@@ -1,5 +1,5 @@
 # Input and output
-### ScanMicosatellites.py 
+### Scan the microsatellites from reference genome (ScanMicosatellites.py)
 The input of ScanMicosatellites.py is reference genome file, and the output is the information of the microsatellites in the genome.
 
         python ScanMicosatellites.py -r GRCh38.d1.vd1.fa -m GRCh38.d1.vd1.fa.microsatellites
