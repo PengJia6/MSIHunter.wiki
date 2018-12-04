@@ -43,11 +43,11 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas,numba an
      optional arguments:
        -h,  --help            
                show this help message and exit
-       -train  --train_set_for_sites_selection  <string>
-               train set information [required]
-       -w,  --workspace  <string>
+       -i,  --input_configure <string>
+               information of train set [required]
+       -o,  --workspace  <string>
                prefix of the output [required]
-       -m,  --Microsatellite <string>
+       -m,  --microsatellite <string>
                path of the Microsatellite [required]
        -t,  --threads <int>
                Number of additional threads to use [default:4]
@@ -63,14 +63,14 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas,numba an
      optional arguments:
        -h,  --help            
                show this help message and exit
-       -i,  --input_configure_file <string>
+       -i,  --input_configure <string>
                The path of input configure files [required]
        -w,  --workspace <string>
                prefix of the output [required]
-       -m,  --Microsatellite_configure <string>
+       -mc, --microsatellite_configure <string>
                path of the Microsatellite configure files [required]
        -t,  --threads <int>
-               Number of additional threads to use [default:4]
+               number of additional threads to use [default:4]
        -q,  --minimum_mapping_quality <int>
                minimum mapping quality of read [default:20]
        -s,  --minimum_support_reads <int>
@@ -100,13 +100,34 @@ First, you need to scan the reference genome to get all microsatellites of the w
 
 For the same cancer, this step only need to be done once. This step needs some cases that you know the MSI status, and we recommend that both MSI positive (MSI-H) and MSI (MSI-L/MSS) negative you use in this step should be more than 20, under this circumstance, you will get more reliable results.
 
-        pyhton path/to/MSIHunter/src/SelectDiscriminativeMS.py -train trainInfo.csv -m microsatellites_GRch38.csv -w MSIHunterTrain
+        pyhton path/to/MSIHunter/src/SelectDiscriminativeMS.py -i trainInfo.csv -m microsatellites_GRch38.csv -o MSIHunterTrain
 
 If you don't have enough data to do this step you can use the discriminative Microsatellites selected by us. We provide the results of colorectal, gastric and endometrial cancer, and the training data is from TCGA.
 
 **Step 5: MSI Evaluation**
 
-        python path/to/MSIhunter/src/MSIhunter.py -m mirosatellitesConfig.csv -i inputConfig.csv -o prefix
+        python path/to/MSIhunter/src/MSIhunter.py -mc mirosatellitesConfig.csv -i inputConfig.csv -o prefix
 
 # Input and output
+### ScanMicosatellites.py 
+The input of ScanMicosatellites.py is reference genome file, and the output is the information of the microsatellites in the genome.
+* Format of the microsatellites file
+
+        ID,chr,pos,motif,motifLen,repeatTimes,prefix,suffix
+        chr1_26453,chr1,26453,GT,2,6,TGTTA,TTGCT
+        chr1_28588,chr1,28588,T,1,15,GGTGG,GCATC
+        chr1_30867,chr1,30867,CT,2,12,TCTCC,CATTT
+        chr1_30910,chr1,30910,TC,2,6,TCATT,GCTAT
+        chr1_30935,chr1,30935,TC,2,6,ATTTT,TTTCT
+        chr1_31719,chr1,31719,A,1,14,CTCAG,GTACT
+        chr1_31807,chr1,31807,AC,2,5,AATAT,CACAT
+        chr1_33449,chr1,33449,A,1,15,CCATT,GGACC
+        chr1_33530,chr1,33530,T,1,11,TTTTC,ATATA
+
+
+
+
+
+
+
 
