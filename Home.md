@@ -57,7 +57,9 @@ If you want to use MSIhunter, you need python3 with pysam,numpy, pandas and scip
                minimum support reads of an available microsatellite [default:20]
 
   ### python MSIhunter.py [options]
+
      Evaluate MSI using only tumor sequencing data
+
      optional arguments:
        -h,  --help            
                show this help message and exit
