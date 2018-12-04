@@ -21,5 +21,44 @@ The input of ScanMicosatellites.py is reference genome file, and the output is t
             repeatTimes: repeat times 
             prefix: the prefix sequence of the microsatellite 
             suffix: the suffix sequence of the microsatellite 
-### SelectDiscriminativeMS.py 
+###  Select the discriminative Microsatellites (SelectDiscriminativeMS.py)
 This step needs to be done according to the train cases, you need to provide the configure file of your train set information and the microsatellites you obtain from the previous step or the microsatellites on our github. 
+
+        pyhton SelectDiscriminativeMS.py -i trainConfigure.csv -m GRCh38.d1.vd1.fa.microsatellites -o MSIHunterTrain
+        Input: 
+            ├── trainConfigure.csv  
+            └── GRCh38.d1.vd1.fa.microsatellites
+
+        Output:
+            MSIHunterTrain
+            ├── dis
+            │   ├── TCGA-00-0001.dis
+            │   ├── TCGA-00-0001.pro
+            │   ├── TCGA-00-0002.dis
+            │   ├── TCGA-00-0002.pro
+            │   ├── TCGA-00-0003.dis
+            │   ├── TCGA-00-0003.pro
+            │   ├── TCGA-00-0004.dis
+            │   └── TCGA-00-0004.pro
+            ├── DiscriminativeLocis_TCGA-CRC.csv
+            └── DiscriminativeLocis_TCGA-STAD.csv
+       
+* Format of the input configure file (trainConfigure.csv)
+
+           caseId,bamPath,cancerType,MSI
+           TCGA-00-0001,path/TCGA-00-0001.bam,TCGA-CRC,MSS
+           TCGA-00-0002,path/TCGA-00-0002.bam,TCGA-CRC,MSI-H
+           TCGA-00-0003,path/TCGA-00-0003.bam,TCGA-STAD,MSS
+           TCGA-00-0004,path/TCGA-00-0004.bam,TCGA-STAD,MSI-H
+* Format of the DiscriminativeLocis file (DiscriminativeLocis_TCGA-STAD.csv)
+
+           ID,chr,pos,motif,motifLen,repeatTimes,prefix,suffix,threshold
+           chr1_26453,chr1,26453,GT,2,6,TGTTA,TTGCT,0.0105
+           chr1_28588,chr1,28588,T,1,15,GGTGG,GCATC,0.0325
+           chr1_30910,chr1,30910,TC,2,6,TCATT,GCTAT,0.1252 
+
+                 
+
+
+
+ 
