@@ -1,7 +1,10 @@
 # Input and output
 ### ScanMicosatellites.py 
 The input of ScanMicosatellites.py is reference genome file, and the output is the information of the microsatellites in the genome.
-* Format of the microsatellites file
+
+        python ScanMicosatellites.py -r GRCh38.d1.vd1.fa -m GRCh38.d1.vd1.fa.microsatellites
+
+* Format of the microsatellites file (GRCh38.d1.vd1.fa.microsatellites)
 
         ID,chr,pos,motif,motifLen,repeatTimes,prefix,suffix
         chr1_26453,chr1,26453,GT,2,6,TGTTA,TTGCT
@@ -19,4 +22,4 @@ The input of ScanMicosatellites.py is reference genome file, and the output is t
             prefix: the prefix sequence of the microsatellite 
             suffix: the suffix sequence of the microsatellite 
 ### SelectDiscriminativeMS.py 
-This step needs to be done according to the input 
+This step needs to be done according to the train cases, you need to provide the configure file of your train set information and the microsatellites you obtain from the previous step or the microsatellites on our github. 
